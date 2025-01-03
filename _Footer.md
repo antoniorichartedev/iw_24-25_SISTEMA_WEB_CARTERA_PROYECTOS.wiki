@@ -1,1 +1,1 @@
-1. [Introducción](introduccion.md)
+© Projectum 2025. Todos los derechos reservados.
