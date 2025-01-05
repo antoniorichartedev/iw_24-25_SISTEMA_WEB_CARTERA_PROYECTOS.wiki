@@ -16,10 +16,10 @@ A la hora de reunirnos para hablar de nuevas iteraciones del proyecto, siempre h
 Cuando decimos que algo está hecho o realizado, es cuando nosotros, como Scrum Master, vemos que alguno de nosotros ha implementado una funcionalidad de la app y, tras haber revisado dicha funcionalidad implementada (que funcione correctamente y cumpla con los requisitos), pues marcamos la issue correspondiente como `closed`.
 
 # 5. Herramientas utilizadas en el proyecto
-Para **comunicarnos**, hemos utilizado `WhatsApp`.
-Para **programar**, hemos utilizado `IntelliJ IDEA`, de manera que para utilizar `Maven` nos resulte más fácil y rápido.
-Para **diseño y modelado**, `draw.io`.
-Para la **gestión y documentación del proyecto**, por excelencia, `GitHub`.
+- Para **comunicarnos**, hemos utilizado `WhatsApp`.
+- Para **programar**, hemos utilizado `IntelliJ IDEA`, de manera que para utilizar `Maven` nos resulte más fácil y rápido.
+- Para **diseño y modelado**, `draw.io`.
+- Para la **gestión y documentación del proyecto**, por excelencia, `GitHub`.
 
 # 6. RoadMap del proyecto
 A la hora de organizarnos, lo hemos hecho en distintos hitos:
