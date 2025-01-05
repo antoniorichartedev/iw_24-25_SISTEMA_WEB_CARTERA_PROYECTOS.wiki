@@ -9,7 +9,7 @@
    - [Reuniones del grupo](./reuniones-del-grupo)
    - [Definición de DONE](./definición-de-done)
    - [Herramientas utilizadas en el proyecto](./herramientas-utilizadas-en-el-proyecto)
-   - [RoadMap del proyecto](./roadMap-del-proyecto)
+   - [RoadMap del proyecto](./roadmap-del-proyecto)
        - [Hito 1: Preparación del proyecto (17 de octubre 2024 - 24 de octubre 2024)](./hito-1-Preparacion-del-proyecto)
        - [Hito 2: Análisis de requisitos y Diseño de entidades (24 de octubre 2024 - 31 de octubre 2024)](./hito-2-Analisis-de-requisitos-y-Diseno-de-entidades)
        - [Hito 3: Versión inicial del proyecto, Spring Boot y familiarización con Vaadin (31 de octubre - 14 de noviembre 2024)](./hito-3-Version-inicial-del-proyecto)
