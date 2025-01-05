@@ -1,5 +1,5 @@
 # Contenidos
-1. [Introducción](introduccion.md)
-   - [Descripción del proyecto](introduccion.md#descripción-del-proyecto)
-   - [Estructura del proyecto](introduccion.md#estructura-del-proyecto)
-   - [Referencias útiles](introduccion.md#referencias-útiles)
+1. [Introducción](introduccion)
+   - [Descripción del proyecto](introduccion#descripción-del-proyecto)
+   - [Estructura del proyecto](introduccion#estructura-del-proyecto)
+   - [Referencias útiles](introduccion#referencias-útiles)
