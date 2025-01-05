@@ -1,7 +1,7 @@
 # 1. Integrantes del grupo
-Laura Guerrero Ramos
-Pablo García Bravo
-Antonio Richarte González
+- Laura Guerrero Ramos
+- Pablo García Bravo
+- Antonio Richarte González
 
 # 2. Roles
 Todos los integrantes de este grupo cumplen los siguientes roles:
