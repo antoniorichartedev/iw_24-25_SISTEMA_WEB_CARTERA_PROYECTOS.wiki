@@ -17,7 +17,7 @@
        - [Hito 5: Gestión de los usuarios (1 de diciembre 2024 - 23 de diciembre 2024)](./Hito-5-Gestion-de-los-usuarios)
        - [Hito 6: Gestión de los proyectos (23 de diciembre 2024 - en curso)](./Hito-6-Gestion-de-los-proyectos)
        - [Hito 7: Despliegue de la aplicación en AWS Beanstalk](./Hito-7-Despliegue-en-AWS-Beanstalk)
-3. [Análisis de Requisitos](./Analisis-de-Requisitos)
+3. [Análisis de Requisitos](./Análisis-de-Requisitos)
    - [Requisitos de tecnología](./Requisitos-de-tecnologia)
    - [Requisitos de información](./Requisitos-de-informacion)
        - [Usuario](./Usuario)
