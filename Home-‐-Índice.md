@@ -3,7 +3,7 @@
    - [Descripción del proyecto](introduccion#descripción-del-proyecto)
    - [Estructura del proyecto](introduccion#estructura-del-proyecto)
    - [Referencias útiles](introduccion#referencias-útiles)
-2. [Plan de proyecto](Plan de proyecto)
+2. [Plan de proyecto](./Plan%20de%20proyecto)
    - [Integrantes del grupo](./Integrantes-del-grupo)
    - [Roles](./Roles)
    - [Reuniones del grupo](./Reuniones-del-grupo)
