@@ -46,8 +46,8 @@
    - [Captura de requisitos](Análisis-de-requisitos#captura-de-requisitos)
    - [Herramientas de modelado](Análisis-de-requisitos#herramientas-de-modelado)
 
-4. Diseño y construcción
+4. [Diseño y construcción](./Diseño-y-construcción)
 
-5. Pruebas
+5. [Pruebas](./Pruebas)
 
-6. Despliegue y operaciones
+6. [Despliegue y operaciones](./Despliegue-y-operaciones)
