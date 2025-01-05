@@ -7,7 +7,7 @@
    - [Integrantes del grupo](./Integrantes-del-grupo)
    - [Roles](./Roles)
    - [Reuniones del grupo](./Reuniones-del-grupo)
-   - [Definición de DONE](./Definición-de-DONE)
+   - [Definición de DONE](./Definicion-de-DONE)
    - [Herramientas utilizadas en el proyecto](./Herramientas-utilizadas-en-el-proyecto)
    - [RoadMap del proyecto](./RoadMap-del-proyecto)
        - [Hito 1: Preparación del proyecto (17 de octubre 2024 - 24 de octubre 2024)](./Hito-1-Preparacion-del-proyecto)
