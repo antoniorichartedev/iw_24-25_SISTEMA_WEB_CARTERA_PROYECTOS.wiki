@@ -5,9 +5,9 @@
 
 # 2. Roles
 Todos los integrantes de este grupo cumplen los siguientes roles:
-    - Antonio: Scrum Master, Product Owner, Arquitecto SW, Analista, Programador, Tester y Administrador de sistemas.
-    - Laura: Scrum Master, Product Owner, Arquitecta SW, Diseñadora de Interfaz de usuario, Programadora, Tester y Administradora de sistemas.
-    - Pablo: Scrum Master, Product Owner, Arquitecto SW, Analista, Programador, Tester y Administrador de sistemas.
+- Antonio: Scrum Master, Product Owner, Arquitecto SW, Analista, Programador, Tester y Administrador de sistemas.
+- Laura: Scrum Master, Product Owner, Arquitecta SW, Diseñadora de Interfaz de usuario, Programadora, Tester y Administradora de sistemas.
+- Pablo: Scrum Master, Product Owner, Arquitecto SW, Analista, Programador, Tester y Administrador de sistemas.
 
 # 3. Reuniones del grupo
 A la hora de reunirnos para hablar de nuevas iteraciones del proyecto, siempre ha sido en horario de prácticas de la asignatura, en la cafetería de la universidad antes de entrar a prácticas o por WhatsApp para ir resolviendo toda duda, pregunta o lo que sea que nos haya surgido durante el desarrollo del proyecto.
