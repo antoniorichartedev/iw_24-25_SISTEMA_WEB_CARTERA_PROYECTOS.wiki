@@ -29,6 +29,9 @@ Tenemos:
 ## Administrar Usuarios
 El usuario con el rol de `ADMIN`, puede gestionar todos los usuarios registrados en el sistema.
 
+## Editar Usuario
+El usuario, con cualquier rol, puede editar sus datos personales.
+
 ## Ver proyectos
 El usuario, con `cualquier rol`, puede ver los proyectos (que no solicitudes) que están en curso.
 
