@@ -51,7 +51,8 @@
    - [Diagrama conceptual de Datos](Diseño-y-construcción#diagrama-conceptual-de-datos-uml)
    - [Diagrama de casos de uso](Diseño-y-construcción#diagrama-de-casos-de-uso)
    - [Modelo de interfaz de usuario](Diseño-y-construcción#modelo-de-interfaz-de-usuario)
-
+   - [Diagrama de contexto C4](Diseño-y-construcción#diagrama-de-contexto-c4)
+   - [Diagrama de contenedores C4](Diseño-y-construcción#diagrama-de-contenedores-c4)
 5. [Pruebas](./Pruebas)
 
 6. [Despliegue y operaciones](./Despliegue-y-operaciones)
