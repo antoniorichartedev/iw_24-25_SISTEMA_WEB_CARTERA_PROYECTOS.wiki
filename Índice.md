@@ -49,6 +49,8 @@
 
 4. [Diseño y construcción](./Diseño-y-construcción)
    - [Diagrama conceptual de Datos](Diseño-y-construcción#diagrama-conceptual-de-datos-uml)
+   - [Diagrama de casos de uso](Diseño-y-construcción#diagrama-de-casos-de-uso)
+   - [Modelo de interfaz de usuario](Diseño-y-construcción#modelo-de-interfaz-de-usuario)
 
 5. [Pruebas](./Pruebas)
 
