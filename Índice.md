@@ -25,6 +25,7 @@
        - [Proyecto](Análisis-de-requisitos#proyecto)
    - [Requisitos funcionales](Análisis-de-requisitos#3-requisitos-funcionales)
        - [Administrar Usuarios](Análisis-de-requisitos#administrar-usuarios)
+       - [Editar Usuario](Análisis-de-requisitos#ver-proyectos-usuario)
        - [Ver proyectos](Análisis-de-requisitos#ver-proyectos)
        - [Ver proyectos Usuario](Análisis-de-requisitos#ver-proyectos-usuario)
        - [Rellenar Formulario (tanto para el CIO como para la OT)](Análisis-de-requisitos#rellenar-formulario-tanto-para-el-cio-como-para-la-ot)
