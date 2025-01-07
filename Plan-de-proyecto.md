@@ -18,7 +18,7 @@ Cuando decimos que algo está hecho o realizado, es cuando nosotros, como Scrum 
 # 5. Herramientas utilizadas en el proyecto
 - Para **comunicarnos**, hemos utilizado `WhatsApp`.
 - Para **programar**, hemos utilizado `IntelliJ IDEA`, de manera que para utilizar `Maven` nos resulte más fácil y rápido.
-- Para **diseño y modelado**, `draw.io`.
+- Para **diseño y modelado**, `draw.io` para los modelados UML y `structurizr` para los diagramas C4.
 - Para la **gestión y documentación del proyecto**, por excelencia, `GitHub`.
 
 # 6. RoadMap del proyecto
