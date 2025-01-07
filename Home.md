@@ -1,3 +1,3 @@
-Welcome to the iw_24-25_SISTEMA_WEB_CARTERA_PROYECTOS wiki!
+Bienvenido a la wiki de Projectum!
 
 Consulta el índice de la wiki aquí -> [Índice](Índice)
