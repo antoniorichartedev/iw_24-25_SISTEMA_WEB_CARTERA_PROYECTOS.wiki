@@ -12,3 +12,7 @@
 
 # Diagrama de contenedores C4
 ![Diagrama de contenedores C4](https://github.com/user-attachments/assets/9f2de5d1-e8ce-4b33-a247-ddb0bcddaa72)
+
+# Diagrama de componentes C4
+![Diagrama de componentes C4](https://github.com/user-attachments/assets/f165420b-a232-45da-89c4-db2e8766e2c0)
+
