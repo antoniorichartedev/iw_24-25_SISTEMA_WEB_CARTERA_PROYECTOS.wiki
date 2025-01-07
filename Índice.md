@@ -53,6 +53,8 @@
    - [Modelo de interfaz de usuario](Diseño-y-construcción#modelo-de-interfaz-de-usuario)
    - [Diagrama de contexto C4](Diseño-y-construcción#diagrama-de-contexto-c4)
    - [Diagrama de contenedores C4](Diseño-y-construcción#diagrama-de-contenedores-c4)
+   - [Diagrama de componentes C4](Diseño-y-construcción#diagrama-de-componentes-c4)
+   - [Diagrama de clases UML](Diseño-y-construcción#diagrama-de-clases-uml)
 5. [Pruebas](./Pruebas)
 
 6. [Despliegue y operaciones](./Despliegue-y-operaciones)
