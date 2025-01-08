@@ -21,6 +21,9 @@ Contiene la información necesaria para saber qué proyecto se ha valorado y qui
 ## Proyecto
 Contiene la información necesaria del proyecto, con sus documentos y tal. Cuando se solicita un proyecto a través de la app, se crea una nueva instancia de proyecto en el estado de `Sin Avalar`, de manera que, cualquier usuario que entre a la app, no puede ver aquellos proyectos que todavia no han sido avalados. Cuando un proyecto ya ha sido avalado, valorado por el CIO y la OT y el CIO decida llevar a cabo el proyecto, su estado pasa a ser en desarrollo, de manera que, ahora sí, todos los usuarios pueden ver ese proyecto.
 
+## Convocatoria
+Tenemos toda la información referida a las convocatorias en las que se pueden mandar solicitudes de proyectos. Aquí tenemos la `fecha de inicio`, la `fecha de fin`, `nombre` y `actividad`, que se refiere a que si la convocatoria actual está activa o no.
+
 **Si desea saber más información, véase los diagramas.**   
 
 # 3. Requisitos funcionales
@@ -38,11 +41,8 @@ El usuario, con `cualquier rol`, puede ver los proyectos (que no solicitudes) qu
 ## Ver proyectos Usuario
 El usuario que haya solicitado proyectos, puede ver el listado de sus proyectos, ya sean solicitados o en curso.
 
-## Rellenar Formulario (tanto para el CIO como para la OT)
-El usuario con el rol de `CIO` y `OT`, realizan un formulario para validar estratégica y técnicamente, respectivamente, un proyecto en concreto.
-
-## Ver Formulario (tanto para el CIO como para la OT)
-El usuario con el rol de `CIO` y `OT`, puede ver los formularios que ha rellenado con la puntuación y el proyecto que ha evaluado.
+## Valorar Proyecto (tanto para el CIO como para la OT)
+El usuario con el rol de `CIO` y `OT`, realizan un formulario para valorar estratégica y técnicamente, respectivamente, un proyecto en concreto.
 
 ## Solicitar Proyecto
 El usuario, con el rol de `USER` y `PROMOTOR`, puede solicitar una propuesta de proyecto, rellenando el formulario que se le facilita.
@@ -52,6 +52,9 @@ El usuario, con el rol de `PROMOTOR`, avala el proyecto para que el CIO y la OT 
 
 ## Confirmar Proyecto
 El usuario, con el rol de `CIO` (siendo el máximo responsable), confirmará o rechazará el proyecto.
+
+## Gestionar convocatorias
+El usuario, con el rol de CIO, puede gestionar las convocatorias.
 
 ## Confirmar Cuenta
 Cualquier usuario que se registre en la app, el servicio de mensajería le facilitará un correo con un código de registro y un enlace al que debe de acceder para introducir dicho código, de manera que, su cuenta se activará.
@@ -102,5 +105,5 @@ Cualquier usuario puede ver las preguntas frecuentes para poder solucionar las d
 Los requisitos se han capturado en las propias diapositivas de los objetivos del proyecto y preguntando al profe.
 
 # 7. Herramientas de modelado.
-Hemos utilizado la herramienta `draw.io` para hacer el modelado UML.
+Hemos utilizado la herramienta `draw.io` para hacer el modelado UML y `structurizr` para el modelado de los diagramas C4
 
