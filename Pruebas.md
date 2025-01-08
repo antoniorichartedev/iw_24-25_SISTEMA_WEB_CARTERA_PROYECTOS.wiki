@@ -5,3 +5,5 @@ Las pruebas que hemos realizado en este proyecto se pueden dividir en los siguie
 - Pruebas funcionales, siendo estas evaluadas manualmente en las distintas interfaces de la aplicación.
 - Pruebas de rendimiento, donde encontraremos pruebas de rendimiento web, donde usaremos Lighthouse, y pruebas de carga y estrés, donde usamos JMeter.
 - Pruebas de accesibilidad, donde usaremos Lighthouse para testear la accesibilidad.
+
+Las pruebas unitarias y las pruebas de integración las podremos encontrar en la carpeta de [Tests](src/test).
