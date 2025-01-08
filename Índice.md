@@ -59,7 +59,7 @@
         - [Diagrama de la clase Proyecto](Diseño-y-construcción#diagrama-de-la-clase-proyecto)
         - [Diagrama de la clase Formulario](Diseño-y-construcción#diagrama-de-la-clase-formulario)
         - [Diagrama de la clase Convocatoria](Diseño-y-construcción#diagrama-de-la-clase-convocatoria)
-   - [Diagrama de secuencia]
+   - [Diagrama de secuencia](Diseño-y-construcción#diagrama-de-secuencia)
 
 5. [Pruebas](./Pruebas)
 
