@@ -1,5 +1,5 @@
 # Diagrama conceptual de Datos UML
-![Diagrama conceptual de datos](https://github.com/user-attachments/assets/5f3c5f6c-fc6d-44cb-bf8a-29e4de4e509b)
+![Diagrama conceptual de datos](https://github.com/user-attachments/assets/2089e469-04ac-46d3-9795-0cd311f8584a)
 
 # Diagrama de casos de uso
 ![Diagrama de casos de uso](https://github.com/user-attachments/assets/3790ec43-7804-4dc7-8cab-0725f2d98e9e)
