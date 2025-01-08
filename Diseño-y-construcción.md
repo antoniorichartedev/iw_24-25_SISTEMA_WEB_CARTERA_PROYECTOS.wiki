@@ -19,4 +19,8 @@
 # Diagrama de clases UML
 ![diagrama usuario](https://github.com/user-attachments/assets/db7d8cc1-ec7d-4f3a-a52d-948c5ace7243)
 
+![diagrama proyecto](https://github.com/user-attachments/assets/4e552d18-0d52-4837-8097-43fbf27329f7)
+
+![diagrama formulario](https://github.com/user-attachments/assets/508ec66b-2af3-44fa-904d-c09a5af3e5ee)
+
 
