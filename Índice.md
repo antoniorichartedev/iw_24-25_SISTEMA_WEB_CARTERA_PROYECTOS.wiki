@@ -55,6 +55,10 @@
    - [Diagrama de contenedores C4](Diseño-y-construcción#diagrama-de-contenedores-c4)
    - [Diagrama de componentes C4](Diseño-y-construcción#diagrama-de-componentes-c4)
    - [Diagramas de clases UML](Diseño-y-construcción#diagramas-de-clases-uml)
+        - [Diagrama de la clase Usuario](Diseño-y-construcción#diagrama-de-la-clase-usuario)
+        - [Diagrama de la clase Proyecto](Diseño-y-construcción#diagrama-de-la-clase-proyecto)
+        - [Diagrama de la clase Formulario](Diseño-y-construcción#diagrama-de-la-clase-formulario)
+        - [Diagrama de la clase Convocatoria](Diseño-y-construcción#diagrama-de-la-clase-convocatoria)
 
 5. [Pruebas](./Pruebas)
 
