@@ -20,7 +20,7 @@
 Tenemos los diagramas de la clase Usuario, Proyecto, Formulario y Convocatoria.
 
 ## Diagrama de la clase Usuario
-![diagrama usuario](https://github.com/user-attachments/assets/393c5c78-904f-4ae7-a5f5-f77b991c1fb5)
+![diagrama usuario](https://github.com/user-attachments/assets/dad85155-c4fb-4869-9afa-a7b00967e9b4)
 
 ## Diagrama de la clase Proyecto
 ![diagrama proyecto](https://github.com/user-attachments/assets/4e552d18-0d52-4837-8097-43fbf27329f7)
