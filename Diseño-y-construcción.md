@@ -1,8 +1,8 @@
 # Diagrama conceptual de Datos UML
-![Diagrama conceptual de datos](https://github.com/user-attachments/assets/d9824dd1-b3b3-4480-bb0e-3887813418f3)
+![Diagrama conceptual de datos](https://github.com/user-attachments/assets/d9763fda-8228-43b6-8447-9059ae6723f9)
 
 # Diagrama de casos de uso
-![Diagrama de casos de uso](https://github.com/user-attachments/assets/3790ec43-7804-4dc7-8cab-0725f2d98e9e)
+![Diagrama de casos de uso](https://github.com/user-attachments/assets/5ae803a3-da2d-4c1c-9820-d84e44d529fd)
 
 # Modelo de interfaz de usuario
 [Modelo de interfaz de usuario (en PDF, descárgalo para verlo)](https://github.com/user-attachments/files/18322850/Wireframes.Projectum.pdf)
@@ -16,7 +16,7 @@
 # Diagrama de componentes C4
 ![Diagrama de componentes C4](https://github.com/user-attachments/assets/f165420b-a232-45da-89c4-db2e8766e2c0)
 
-# Diagrama de clases UML
+# Diagramas de clases UML
 ![diagrama usuario](https://github.com/user-attachments/assets/db7d8cc1-ec7d-4f3a-a52d-948c5ace7243)
 
 ![diagrama proyecto](https://github.com/user-attachments/assets/4e552d18-0d52-4837-8097-43fbf27329f7)
