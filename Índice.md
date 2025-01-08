@@ -54,7 +54,7 @@
    - [Diagrama de contexto C4](Diseño-y-construcción#diagrama-de-contexto-c4)
    - [Diagrama de contenedores C4](Diseño-y-construcción#diagrama-de-contenedores-c4)
    - [Diagrama de componentes C4](Diseño-y-construcción#diagrama-de-componentes-c4)
-   - [Diagrama de clases UML](Diseño-y-construcción#diagramas-de-clases-uml)
+   - [Diagramas de clases UML](Diseño-y-construcción#diagramas-de-clases-uml)
 
 5. [Pruebas](./Pruebas)
 
