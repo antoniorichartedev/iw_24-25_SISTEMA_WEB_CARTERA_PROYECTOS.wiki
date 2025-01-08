@@ -29,4 +29,5 @@ Tenemos los diagramas de la clase Usuario, Proyecto, Formulario y Convocatoria.
 ![diagrama formulario](https://github.com/user-attachments/assets/508ec66b-2af3-44fa-904d-c09a5af3e5ee)
 
 ## Diagrama de la clase Convocatoria
-![diagrama convocatoria](https://github.com/user-attachments/assets/4b5d80fc-07be-4483-8472-616d1746304b)
+![diagrama convocatoria](https://github.com/user-attachments/assets/6170f359-1929-432b-93d8-001d0c0674d8)
+
