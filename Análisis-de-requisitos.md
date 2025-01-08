@@ -54,7 +54,7 @@ El usuario, con el rol de `PROMOTOR`, avala el proyecto para que el CIO y la OT 
 El usuario, con el rol de `CIO` (siendo el máximo responsable), confirmará o rechazará el proyecto.
 
 ## Gestionar convocatorias
-El usuario, con el rol de CIO, puede gestionar las convocatorias.
+El usuario, con el rol de `CIO`, puede gestionar las convocatorias.
 
 ## Confirmar Cuenta
 Cualquier usuario que se registre en la app, el servicio de mensajería le facilitará un correo con un código de registro y un enlace al que debe de acceder para introducir dicho código, de manera que, su cuenta se activará.
