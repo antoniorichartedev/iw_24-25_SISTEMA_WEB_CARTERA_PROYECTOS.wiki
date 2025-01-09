@@ -62,5 +62,5 @@
    - [Diagrama de secuencia](Diseño-y-construcción#diagrama-de-secuencia)
 
 5. [Pruebas](./Pruebas)
-
+   - [Análisis estático de código](Pruebas#análisis-estático-de-código-sonarcloud)
 6. [Despliegue y operaciones](./Despliegue-y-operaciones)
