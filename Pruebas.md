@@ -7,3 +7,6 @@ Las pruebas que hemos realizado en este proyecto se pueden dividir en los siguie
 - Pruebas de accesibilidad, donde usaremos Lighthouse para testear la accesibilidad.
 
 Las pruebas unitarias y las pruebas de integración las podremos encontrar en la carpeta de [Tests](src/test).
+
+# Análisis estático de código (SonarCloud)
+![sonarcloud](https://github.com/user-attachments/assets/8e67089c-84a2-418d-bdbf-0521592d9c63)
